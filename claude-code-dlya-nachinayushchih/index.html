@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code для начинающих - Справочник по Claude на русском</title>
+<meta name="description" content="Как установить Claude Code, проверить версию, войти и начать работу в проекте. Пошагово, по документации Anthropic на 8 декабря 2026 года.">
+<link rel="canonical" href="https://maximsamus.github.io/claude-spravochnik/claude-code-dlya-nachinayushchih/">
+<style>body{font:17px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1d1d22;background:#fff;margin:0}
+header{background:#2a1740;color:#fff;padding:14px 20px}header a{color:#fff;text-decoration:none;font-weight:600}
+nav{background:#f3eef8;padding:10px 20px;font-size:15px}nav a{margin-right:16px;color:#5b2a86;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:24px 20px}h1{font-size:30px;line-height:1.25}h2{font-size:22px;margin-top:32px}
+a{color:#7a1f3d}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid #d8d0e0;padding:6px 10px;text-align:left;vertical-align:top}
+code{background:#f3eef8;padding:1px 5px;border-radius:4px}pre{background:#f3eef8;padding:12px;overflow:auto;border-radius:6px}
+footer{max-width:760px;margin:0 auto;padding:20px;color:#666;font-size:14px;border-top:1px solid #eee}</style>
+</head>
+<body>
+<header><a href="/claude-spravochnik/">Справочник по Claude на русском</a></header>
+<nav><a href="/claude-spravochnik/">Главная</a><a href="/claude-spravochnik/chto-takoe-claude/">Что такое Claude</a><a href="/claude-spravochnik/modeli-claude/">Модели</a><a href="/claude-spravochnik/tarify-claude/">Тарифы</a><a href="/claude-spravochnik/claude-code-dlya-nachinayushchih/">Claude Code</a><a href="/claude-spravochnik/chastye-oshibki/">Частые ошибки</a><a href="/claude-spravochnik/slovar-terminov/">Словарь</a></nav>
+<main>
+<h1>Claude Code для начинающих: установка и первый запуск</h1>
+<p>Claude Code работает в терминале, в расширениях для VS Code и JetBrains, в приложении для компьютера и в вебе. Большинству вариантов нужна подписка Claude или аккаунт Anthropic Console.</p>
+<h2>Установка в терминале</h2>
+<p>Документация рекомендует нативную установку. Для macOS, Linux и WSL это команда <code>curl -fsSL https://claude.ai/install.sh | bash</code>. В Windows PowerShell используется <code>irm https://claude.ai/install.ps1 | iex</code>. Команду для PowerShell нельзя вставлять в обычную командную строку CMD, и наоборот.</p>
+<p>Установщик не показывает прогресс. Когда он завершится, откройте новое окно терминала и выполните <code>claude --version</code>. Если появился номер версии, всё в порядке.</p>
+<h2>Первый запуск</h2>
+<p>Перейдите в папку проекта и запустите <code>claude</code>. При первом запуске Claude Code предложит войти. Дальше документация отправляет к краткому руководству по быстрому старту.</p>
+<h2>Что сделать в первый день</h2>
+<p>В новом репозитории команда <code>/init</code> создаёт стартовый файл CLAUDE.md, а <code>/memory</code> помогает его доработать. Перед большой правкой полезно включить режим плана командой <code>/plan</code>. Полный список команд собран в <a href="/claude-code-shpargalka/">шпаргалке по Claude Code</a>.</p>
+<p>Если вы выбираете между подпиской и API, пригодится материал <a href="https://claudebase.ru/stati/kak-oplatit-openai-api-i-claude-api-iz-rossii/">ClaudeBase</a>. Первоисточники: <a href="https://code.claude.com/docs/en/overview">обзор</a> и <a href="https://code.claude.com/docs/en/quickstart">быстрый старт</a>.</p>
+</main>
+<footer>Сведения сверены с официальными страницами Anthropic 8 декабря 2026 г.. Условия и тарифы могут измениться, перед решением откройте первоисточник.</footer>
+</body>
+</html>

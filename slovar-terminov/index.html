@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Словарь терминов Claude - Справочник по Claude на русском</title>
+<meta name="description" content="Короткие определения терминов, которые встречаются в работе с Claude и Claude Code: токен, окно контекста, effort, субагент, CLAUDE.md, MCP, skill.">
+<link rel="canonical" href="https://maximsamus.github.io/claude-spravochnik/slovar-terminov/">
+<style>body{font:17px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1d1d22;background:#fff;margin:0}
+header{background:#2a1740;color:#fff;padding:14px 20px}header a{color:#fff;text-decoration:none;font-weight:600}
+nav{background:#f3eef8;padding:10px 20px;font-size:15px}nav a{margin-right:16px;color:#5b2a86;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:24px 20px}h1{font-size:30px;line-height:1.25}h2{font-size:22px;margin-top:32px}
+a{color:#7a1f3d}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid #d8d0e0;padding:6px 10px;text-align:left;vertical-align:top}
+code{background:#f3eef8;padding:1px 5px;border-radius:4px}pre{background:#f3eef8;padding:12px;overflow:auto;border-radius:6px}
+footer{max-width:760px;margin:0 auto;padding:20px;color:#666;font-size:14px;border-top:1px solid #eee}</style>
+</head>
+<body>
+<header><a href="/claude-spravochnik/">Справочник по Claude на русском</a></header>
+<nav><a href="/claude-spravochnik/">Главная</a><a href="/claude-spravochnik/chto-takoe-claude/">Что такое Claude</a><a href="/claude-spravochnik/modeli-claude/">Модели</a><a href="/claude-spravochnik/tarify-claude/">Тарифы</a><a href="/claude-spravochnik/claude-code-dlya-nachinayushchih/">Claude Code</a><a href="/claude-spravochnik/chastye-oshibki/">Частые ошибки</a><a href="/claude-spravochnik/slovar-terminov/">Словарь</a></nav>
+<main>
+<h1>Словарь терминов: токен, контекст, субагент и другие слова</h1>
+<p>Определения написаны простыми словами и опираются на документацию Anthropic. Если термина нет в списке, ищите его в <a href="https://code.claude.com/docs/en/overview">документации Claude Code</a>.</p>
+<dl>
+<dt>Токен</dt><dd>Часть текста, с которой работает модель. Объём запросов и ответов считают в токенах, цены API указывают за миллион токенов.</dd>
+<dt>Окно контекста</dt><dd>Сколько токенов модель удерживает в одном разговоре. У актуальных моделей Claude оно составляет 1 млн токенов.</dd>
+<dt>Максимальный вывод</dt><dd>Предел длины одного ответа. У актуальных моделей - 128 тысяч токенов.</dd>
+<dt>Effort</dt><dd>Уровень усилий, с которым модель рассуждает. В Claude Code его меняет команда <code>/effort</code>.</dd>
+<dt>CLAUDE.md</dt><dd>Файл с правилами проекта, который Claude Code читает в начале работы. Стартовую версию создаёт <code>/init</code>.</dd>
+<dt>Субагент</dt><dd>Отдельный помощник, которому Claude передаёт побочную задачу. Список текущих фоновых задач показывает <code>/tasks</code>.</dd>
+<dt>Рабочее дерево (worktree)</dt><dd>Изолированная копия репозитория. В ней команда <code>/batch</code> запускает независимые части большой правки.</dd>
+<dt>MCP-сервер</dt><dd>Подключаемый сервер, через который Claude Code получает доступ к внешним инструментам. Настраивается командой <code>/mcp</code>.</dd>
+<dt>Skill</dt><dd>Набор инструкций в файле SKILL.md. Claude подключает его, когда он подходит к задаче, или вы вызываете его по имени через косую черту.</dd>
+</dl>
+<p>Для платных планов Claude нужно понимать, как считаются лимиты. Один из способов оформить и проверить подписку описан в материале <a href="https://claudelab.ru/journal/guides/kak-oplatit-claude-pro-max-iz-rossii">https://claudelab.ru/journal/guides/kak-oplatit-claude-pro-max-iz-rossii</a>.</p>
+</main>
+<footer>Сведения сверены с официальными страницами Anthropic 8 декабря 2026 г.. Условия и тарифы могут измениться, перед решением откройте первоисточник.</footer>
+</body>
+</html>

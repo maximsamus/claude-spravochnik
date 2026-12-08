@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Частые ошибки при работе с Claude - Справочник по Claude на русском</title>
+<meta name="description" content="Типичные трудности в первые дни: команда не найдена, переполненный контекст, правки без просмотра, неверная оболочка. Что делать, по документации Anthropic.">
+<link rel="canonical" href="https://maximsamus.github.io/claude-spravochnik/chastye-oshibki/">
+<style>body{font:17px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1d1d22;background:#fff;margin:0}
+header{background:#2a1740;color:#fff;padding:14px 20px}header a{color:#fff;text-decoration:none;font-weight:600}
+nav{background:#f3eef8;padding:10px 20px;font-size:15px}nav a{margin-right:16px;color:#5b2a86;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:24px 20px}h1{font-size:30px;line-height:1.25}h2{font-size:22px;margin-top:32px}
+a{color:#7a1f3d}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid #d8d0e0;padding:6px 10px;text-align:left;vertical-align:top}
+code{background:#f3eef8;padding:1px 5px;border-radius:4px}pre{background:#f3eef8;padding:12px;overflow:auto;border-radius:6px}
+footer{max-width:760px;margin:0 auto;padding:20px;color:#666;font-size:14px;border-top:1px solid #eee}</style>
+</head>
+<body>
+<header><a href="/claude-spravochnik/">Справочник по Claude на русском</a></header>
+<nav><a href="/claude-spravochnik/">Главная</a><a href="/claude-spravochnik/chto-takoe-claude/">Что такое Claude</a><a href="/claude-spravochnik/modeli-claude/">Модели</a><a href="/claude-spravochnik/tarify-claude/">Тарифы</a><a href="/claude-spravochnik/claude-code-dlya-nachinayushchih/">Claude Code</a><a href="/claude-spravochnik/chastye-oshibki/">Частые ошибки</a><a href="/claude-spravochnik/slovar-terminov/">Словарь</a></nav>
+<main>
+<h1>Частые ошибки при работе с Claude и Claude Code</h1>
+<p>Ниже собраны трудности, которые прямо упомянуты в документации Claude Code или следуют из неё. Для каждой указано, что проверить.</p>
+<h2>Команда claude не найдена</h2>
+<p>После установки откройте новое окно терминала. Если оболочка всё равно не находит команду, каталог установки не попал в PATH. Документация выделяет этой проблеме отдельный раздел в руководстве по устранению неполадок установки.</p>
+<h2>Ошибка при вставке команды установки</h2>
+<p>Сообщение про недопустимый разделитель <code>&amp;&amp;</code> означает, что вы в PowerShell, а команда рассчитана на CMD. Сообщение, что <code>irm</code> не распознана, означает обратное. Откройте нужную оболочку и повторите.</p>
+<h2>Разговор стал слишком длинным</h2>
+<p>Команда <code>/context</code> показывает, чем заполнено окно контекста, а <code>/compact</code> сжимает разговор и освобождает место. Для новой задачи удобнее <code>/clear</code>: он начинает с чистого листа и сохраняет память проекта.</p>
+<h2>Изменения приняты без просмотра</h2>
+<p>Перед отправкой работы выполните <code>/diff</code>, чтобы увидеть, что изменилось. Для проверки на ошибки есть <code>/code-review</code>, для проверки на уязвимости - <code>/security-review</code>. Если что-то пошло не так, <code>/rewind</code> откатывает код и разговор к контрольной точке.</p>
+<h2>Подписка оформлена, а доступа нет</h2>
+<p>Такое бывает. Что проверить по шагам, разобрано в статье <a href="https://claudebase.ru/stati/claude-posle-oplaty/">ClaudeBase</a>. Общий порядок действий описан в материале <a href="https://claudelab.ru/journal/guides/kak-polzovatsya-claude-v-rossii">как пользоваться Claude в России</a>.</p>
+<p>Если установка или настройка ведут себя странно, запустите <code>/doctor</code>: команда проверяет установку и конфигурацию и может предложить исправления.</p>
+</main>
+<footer>Сведения сверены с официальными страницами Anthropic 8 декабря 2026 г.. Условия и тарифы могут измениться, перед решением откройте первоисточник.</footer>
+</body>
+</html>
